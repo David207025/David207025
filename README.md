@@ -62,7 +62,7 @@ My projects consist of multiple programming languages and frameworks (this can b
   </thead>
   <tbody>
     <tr>
-      <td rowspan="5">Rust</td>
+      <td rowspan="4">Rust</td>
       <td>Ratatui</td>
     </tr>
     <tr>
